@@ -1,4 +1,4 @@
-# Hi, I'm Abhinand 👋
+# Hi, I'm Abhinand 
 
 ### Aspiring Data Analyst | Python • SQL • Power BI • Tableau • Excel
 
@@ -6,7 +6,7 @@ I am a Data Analytics enthusiast based in Kerala, India, focused on cleaning raw
 
 ---
 
-### 🛠️ Technical Stack & Tools
+###  Technical Stack & Tools
 * **Programming & Data Analysis:** Python (Pandas, NumPy, Matplotlib, Seaborn)
 * **Databases:** SQL (MySQL)
 * **Data Visualization & BI:** Microsoft Power BI (DAX), Tableau, Microsoft Excel
@@ -14,7 +14,7 @@ I am a Data Analytics enthusiast based in Kerala, India, focused on cleaning raw
 
 ---
 
-### 📊 Featured Data Analytics Projects
+###  Featured Data Analytics Projects
 
 #### 1. Sales & Category Performance Analysis
 * **Tools:** Microsoft Power BI, DAX, Python, Excel
@@ -33,6 +33,6 @@ I am a Data Analytics enthusiast based in Kerala, India, focused on cleaning raw
 
 ---
 
-### 📈 GitHub Stats
+###  GitHub Stats
 ![Abhinand's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abhinandkv74-netizen&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinandkv74-netizen&layout=compact&theme=tokyonight)
